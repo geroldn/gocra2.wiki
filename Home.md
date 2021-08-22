@@ -1,1 +1,5 @@
-Welcome to the gocra2 wiki!
+This is the home of the gocra system.
+
+User documentation
+
+Technical documentation
