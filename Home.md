@@ -1,5 +1,5 @@
 This is the home of the gocra system.
 
-User documentation
+[User documentation](https://github.com/geroldn/gocra2/wiki/GOCRA#overview) (in development)
 
-Technical documentation
+Technical documentation (to be made)
