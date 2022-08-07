@@ -21,7 +21,7 @@ Add a repository containing the desired package:
 `sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'`  
 Import GPG kley:  
 `wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`  
-UPdate apt package index:  
+Update apt package index:  
 `sudo apt -y update`  
 Install:  
 `sudo apt install postgresql-14`  
