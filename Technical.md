@@ -15,13 +15,18 @@ cat /etc/debian_version
 ### Install postgres 14
 Did installation next to existing postgres 11 installation.  
 https://computingforgeeks.com/how-to-install-postgresql-14-on-debian/  
+
 install gnupg2:  
 `sudo apt install gnupg2`  
+
 Add a repository containing the desired package:  
 `sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'`  
+
 Import GPG kley:  
 `wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`  
+
 Update apt package index:  
 `sudo apt -y update`  
+
 Install:  
 `sudo apt install postgresql-14`  
