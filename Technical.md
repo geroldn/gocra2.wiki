@@ -13,3 +13,4 @@ cat /etc/debian_version
 10.12
 
 ### Install postgres 14
+https://computingforgeeks.com/how-to-install-postgresql-14-on-debian/
