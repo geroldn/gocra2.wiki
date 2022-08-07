@@ -1,8 +1,9 @@
 ## Gocra technical documentation
 
 ### Argeweb VPS
-debian 10
-postgres 14 (upgraded from 11)
+debian 10  
+postgres 14 (upgraded from 11)  
+(mac: argeweb in /etc/hosts)
 
 ### Update/upgrade Debian
 
