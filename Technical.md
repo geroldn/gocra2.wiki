@@ -31,3 +31,8 @@ Update apt package index:
 
 Install:  
 `sudo apt install postgresql-14`  
+
+### upgrade to stack heroku-22 (from heroku-18)  
+Stack heroku-18 is deprecated. This was the reason for upgrading to python 3.10 as well.  
+`heroku stack:set heroku-22`  
+Further documentation: https://devcenter.heroku.com/articles/stack  
